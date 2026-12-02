@@ -1,6 +1,6 @@
 cask "cmux" do
-  version "2.2.0"
-  sha256 "7ce934364170b740066c469883f791b490cd58279a144487bf17608e2aaab3fd"
+  version "2.3.0"
+  sha256 "f2c9daa9917deada5664116549215771e74e924215ec6d1849e19a6af53258e3"
   url "https://github.com/bn-l/cmux/releases/download/v#{version}/cmux-macos.dmg"
 
   name "cmux"
