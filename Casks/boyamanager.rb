@@ -1,6 +1,6 @@
 cask "boyamanager" do
-  version "0.1.2"
-  sha256 "9c21ff28c68fdfcb5ea6def33ecd23551e2b4b9b3d32df47637831445db72702"
+  version "0.2.0"
+  sha256 "dad3a32b3f3c2b09fdc19bf3c52c5c6a3cdaf777aadb91121edecbd5c57ae3bf"
 
   url "https://github.com/bn-l/boyamanager/releases/download/v#{version}/BoyaManager_#{version}.dmg"
   name "BoyaManager"
