@@ -6,8 +6,8 @@ class Mako < Formula
   # The repo is private, so its tag tarballs 404 without a token, which curl downloads
   # never send. A git clone goes through the user's git credential helper instead.
   url "https://github.com/bn-l/mako.git",
-      tag:      "v0.7.1",
-      revision: "e8539c0bb8d1bb048dacafaf12d9b24e7e821c15"
+      tag:      "v0.7.2",
+      revision: "b8c64911a55a2fb951f8d99e6654c6372c39e30e"
   license "MIT"
 
   head "https://github.com/bn-l/mako.git", branch: "main"
